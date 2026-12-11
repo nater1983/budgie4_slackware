@@ -38,3 +38,27 @@
  }, section: 'Dependencies')
  
  summary({
+
+--- a/meson_options.txt	2026-02-02 23:48:39.500015532 +0000
++++ b/meson_options.txt	2026-02-02 23:49:09.416518033 +0000
+@@ -9,2 +9,3 @@
+ option('malcontent', type: 'boolean', value: false, description: 'build with malcontent support')
+ option('dark_mode_distributor_logo', type: 'string', description: 'absolute path to distributor logo dark mode variant')
++option('network_manager', type: 'boolean', value: true, description: 'build with NetworkManager support')
+
+--- a/panels/meson.build	2026-09-03 16:16:28.205870569 +0000
++++ b/panels/meson.build	2026-09-03 16:16:28.205870569 +0000
+@@ -25,11 +25,10 @@
+   'universal-access',
+   'usage',
+   'user-accounts',
+-  'wwan',
+ ]
+ 
+-if host_is_linux
+-  panels += ['network']
++if enable_network_manager
++  panels += ['network', 'wwan']
+ endif
+ 
+ if host_is_linux_not_s390
