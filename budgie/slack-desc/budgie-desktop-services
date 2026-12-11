@@ -1,0 +1,19 @@
+# HOW TO EDIT THIS FILE:
+# The "handy ruler" below makes it easier to edit a package description. Line
+# up the first '|' above the ':' following the base package name, and the '|'
+# on the right side marks the last column you can put a character in. You must
+# make exactly 11 lines for the formatting to be correct. It's also
+# customary to leave one space after the ':'.
+
+                       |-----handy-ruler------------------------------------------------------|
+budgie-desktop-services: budgie-desktop-services (Budgie desktop services)
+budgie-desktop-services:
+budgie-desktop-services: Budgie Desktop Services is a background service and central
+budgie-desktop-services: component for coordinating desktop functionality in Budgie.
+budgie-desktop-services: It currently provides native Wayland display configuration
+budgie-desktop-services: using the wlr-output-management protocol, including display
+budgie-desktop-services: profiles, automatic hardware matching, and configuration
+budgie-desktop-services: management.
+budgie-desktop-services:
+budgie-desktop-services: Homepage: https://forge.moderndesktop.dev/BuddiesOfBudgie/budgie-desktop-services
+budgie-desktop-services:
