@@ -1,0 +1,19 @@
+# HOW TO EDIT THIS FILE:
+# The "handy ruler" below makes it easier to edit a package description. Line
+# up the first '|' above the ':' following the base package name, and the '|'
+# on the right side marks the last column you can put a character in. You must
+# make exactly 11 lines for the formatting to be correct. It's also
+# customary to leave one space after the ':'.
+
+      |-----handy-ruler------------------------------------------------------|
+toml11: toml11 (TOML parser for C++)
+toml11:
+toml11: toml11 is a header-only TOML parser and serializer library
+toml11: for C++11 and later. It provides support for parsing and
+toml11: manipulating TOML configuration files, with configurable
+toml11: parsing behavior, error reporting, and serialization.
+toml11:
+toml11: Homepage: https://github.com/ToruNiina/toml11
+toml11:
+toml11:
+toml11:
