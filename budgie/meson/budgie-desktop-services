@@ -1,0 +1,10 @@
+mkdir cmake-build
+cd cmake-build
+  cmake .. \
+    "${BUDGIE_CMAKE_ARGS[@]}" \
+    "${BUDGIE_CMAKE_OPT_ARGS[@]}" \
+    -DINSTALL_DESKTOP_FILE=ON \
+    -DINSTALL_SERVICE_FILES=ON \
+    -DINSTALL_LABWC=ON
+make -C ../cmake-build
+make -C ../cmake-build install DESTDIR=$PKG
