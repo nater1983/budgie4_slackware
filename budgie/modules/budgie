@@ -36,6 +36,7 @@ swaybg
 swaylock
 libxfce4windowing-vala
 budgie-desktop
+toml11
 budgie-desktop-services
 budgie-desktop-view
 budgie-session
