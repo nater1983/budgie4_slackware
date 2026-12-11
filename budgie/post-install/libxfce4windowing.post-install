@@ -1,0 +1,3 @@
+find $PKG -mindepth 1 -maxdepth 1 ! -name usr -exec rm -rf {} +
+find $PKG/usr -mindepth 1 -maxdepth 1 ! -name share -exec rm -rf {} +
+find $PKG/usr/share -mindepth 1 -maxdepth 1 ! -name vala -exec rm -rf {} +
