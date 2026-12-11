@@ -4,8 +4,7 @@ cd build
   CXXFLAGS="$SLKCFLAGS" \
   meson setup ..\
     "${BUDGIE_BUILD_ARGS[@]}" \
-    $BUDGIE_OPT_ARGS \
-    -Dcheese=false
+    $BUDGIE_OPT_ARGS
   "${NINJA:=ninja}"
   DESTDIR=$PKG $NINJA install
 cd ..
