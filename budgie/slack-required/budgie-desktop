@@ -1,10 +1,11 @@
-gnome-desktop
 libpeas2
-budgie-screensaver
-zenity
-magpiewm
+gnome-desktop
 gnome-settings-daemon
+libxfce4windowing-vala
 wlopm
 swayidle
 gammastep
-libxfce4windowing-vala
+grim
+slurp
+swaybg
+swaylock
